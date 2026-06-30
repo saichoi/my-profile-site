@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+.cache/
